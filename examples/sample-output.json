@@ -1,0 +1,393 @@
+{
+  "example_recording": {
+    "metadata": {
+      "version": "1.0.0",
+      "timestamp": "2025-09-30T10:30:00.000Z",
+      "totalSteps": 4,
+      "startUrl": "https://example.com/login",
+      "browser": "Chrome",
+      "tool": "Selenium Recorder"
+    },
+    "summary": {
+      "totalSteps": 4,
+      "actionBreakdown": {
+        "sendKeys": 2,
+        "click": 2
+      },
+      "elementTypeBreakdown": {
+        "input": 2,
+        "button": 2
+      },
+      "averageXPathScore": 87.5,
+      "qualityMetrics": {
+        "highQualityXPaths": 3,
+        "mediumQualityXPaths": 1,
+        "lowQualityXPaths": 0
+      }
+    },
+    "steps": [
+      {
+        "stepNumber": 1,
+        "timestamp": 1727691000000,
+        "action": {
+          "type": "sendKeys",
+          "description": "Type text into element",
+          "seleniumMethod": "sendKeys(text)"
+        },
+        "target": {
+          "element": {
+            "tagName": "INPUT",
+            "attributes": {
+              "id": "username",
+              "name": "username",
+              "type": "text",
+              "placeholder": "Enter username"
+            },
+            "textContent": "",
+            "outerHTML": "<input id=\"username\" name=\"username\" type=\"text\" placeholder=\"Enter username\">"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='username']",
+              "strategy": "ById",
+              "score": 90,
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "alternatives": [
+              {
+                "xpath": "//input[@name='username']",
+                "strategy": "ByName",
+                "score": 75,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[@placeholder='Enter username']",
+                "strategy": "ByAttributes",
+                "score": 60,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//input[@name='%s']",
+              "placeholder": "field_name",
+              "example": "username",
+              "description": "Find input by name attribute"
+            },
+            {
+              "template": "//input[@placeholder='%s']",
+              "placeholder": "placeholder_text", 
+              "example": "Enter username",
+              "description": "Find input by placeholder text"
+            }
+          ],
+          "category": {
+            "type": "input",
+            "confidence": 95
+          }
+        },
+        "eventData": {
+          "type": "input",
+          "timestamp": 1727691000000,
+          "value": "john.doe",
+          "inputType": "insertText"
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='username']\")).sendKeys(\"john.doe\");",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='username']\"));\nelement.sendKeys(\"john.doe\");",
+          "pageObjectMethod": {
+            "methodName": "sendKeysUsername",
+            "code": "public void sendKeysUsername(String text) {\n    this.username.sendKeys(text);\n}"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 2,
+        "timestamp": 1727691002000,
+        "action": {
+          "type": "sendKeys",
+          "description": "Type text into element",
+          "seleniumMethod": "sendKeys(text)"
+        },
+        "target": {
+          "element": {
+            "tagName": "INPUT",
+            "attributes": {
+              "id": "password",
+              "name": "password",
+              "type": "password",
+              "placeholder": "Enter password"
+            },
+            "textContent": "",
+            "outerHTML": "<input id=\"password\" name=\"password\" type=\"password\" placeholder=\"Enter password\">"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='password']",
+              "strategy": "ById",
+              "score": 90,
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "alternatives": [
+              {
+                "xpath": "//input[@name='password']",
+                "strategy": "ByName",
+                "score": 75,
+                "description": "Uses name attribute - good for form elements"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//input[@type='%s']",
+              "placeholder": "input_type",
+              "example": "password",
+              "description": "Find input by type attribute"
+            }
+          ],
+          "category": {
+            "type": "input",
+            "confidence": 95
+          }
+        },
+        "eventData": {
+          "type": "input",
+          "timestamp": 1727691002000,
+          "value": "secretpassword",
+          "inputType": "insertText"
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(\"secretpassword\");",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='password']\"));\nelement.sendKeys(\"secretpassword\");",
+          "pageObjectMethod": {
+            "methodName": "sendKeysPassword",
+            "code": "public void sendKeysPassword(String text) {\n    this.password.sendKeys(text);\n}"
+          }
+        }
+      },
+      {
+        "stepNumber": 3,
+        "timestamp": 1727691005000,
+        "action": {
+          "type": "click",
+          "description": "Click on element",
+          "seleniumMethod": "click()"
+        },
+        "target": {
+          "element": {
+            "tagName": "BUTTON",
+            "attributes": {
+              "id": "login-btn",
+              "type": "submit",
+              "class": "btn btn-primary"
+            },
+            "textContent": "Login",
+            "outerHTML": "<button id=\"login-btn\" type=\"submit\" class=\"btn btn-primary\">Login</button>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='login-btn']",
+              "strategy": "ById",
+              "score": 90,
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "alternatives": [
+              {
+                "xpath": "//button[normalize-space(text())='Login']",
+                "strategy": "ByTagAndText",
+                "score": 65,
+                "description": "Uses visible text - good for buttons/links"
+              },
+              {
+                "xpath": "//button[@type='submit']",
+                "strategy": "ByAttributes",
+                "score": 50,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//button[normalize-space(text())='%s']",
+              "placeholder": "button_text",
+              "example": "Login",
+              "description": "Find button by exact text content"
+            },
+            {
+              "template": "//button[contains(@class, '%s')]",
+              "placeholder": "button_class",
+              "example": "btn",
+              "description": "Find button by CSS class"
+            }
+          ],
+          "category": {
+            "type": "button",
+            "confidence": 98
+          }
+        },
+        "eventData": {
+          "type": "click",
+          "timestamp": 1727691005000,
+          "coordinates": { "x": 150, "y": 300 },
+          "button": 0
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='login-btn']\")).click();",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='login-btn']\"));\nelement.click();",
+          "pageObjectMethod": {
+            "methodName": "clickLoginBtn",
+            "code": "public void clickLoginBtn() {\n    this.loginBtn.click();\n}"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "text",
+            "code": "Assert.assertEquals(\"Login\", element.getText());"
+          }
+        }
+      }
+    ],
+    "locatorDictionary": {
+      "categories": {
+        "input": {
+          "count": 2,
+          "averageConfidence": 95,
+          "examples": [
+            {
+              "xpath": "//*[@id='username']",
+              "element": "INPUT",
+              "attributes": { "id": "username", "name": "username", "type": "text" }
+            },
+            {
+              "xpath": "//*[@id='password']", 
+              "element": "INPUT",
+              "attributes": { "id": "password", "name": "password", "type": "password" }
+            }
+          ]
+        },
+        "button": {
+          "count": 1,
+          "averageConfidence": 98,
+          "examples": [
+            {
+              "xpath": "//*[@id='login-btn']",
+              "element": "BUTTON",
+              "attributes": { "id": "login-btn", "type": "submit" }
+            }
+          ]
+        }
+      },
+      "templates": {
+        "input_field_name": {
+          "category": "input",
+          "template": "//input[@name='%s']",
+          "placeholder": "field_name",
+          "description": "Find input by name attribute",
+          "examples": ["username", "password"]
+        },
+        "input_placeholder_text": {
+          "category": "input", 
+          "template": "//input[@placeholder='%s']",
+          "placeholder": "placeholder_text",
+          "description": "Find input by placeholder text",
+          "examples": ["Enter username", "Enter password"]
+        },
+        "button_button_text": {
+          "category": "button",
+          "template": "//button[normalize-space(text())='%s']",
+          "placeholder": "button_text",
+          "description": "Find button by exact text content",
+          "examples": ["Login"]
+        }
+      }
+    },
+    "seleniumTemplate": {
+      "language": "java",
+      "framework": "junit5",
+      "imports": [
+        "import org.openqa.selenium.WebDriver;",
+        "import org.openqa.selenium.WebElement;", 
+        "import org.openqa.selenium.By;",
+        "import org.openqa.selenium.support.ui.Select;",
+        "import org.openqa.selenium.Keys;",
+        "import org.junit.jupiter.api.Test;"
+      ],
+      "className": "RecordedTest",
+      "methods": [
+        {
+          "name": "testRecordedFlow",
+          "steps": [
+            {
+              "stepNumber": 1,
+              "comment": "// Step 1: sendKeys on INPUT",
+              "code": "driver.findElement(By.xpath(\"//*[@id='username']\")).sendKeys(\"john.doe\");",
+              "xpath": "//*[@id='username']"
+            },
+            {
+              "stepNumber": 2, 
+              "comment": "// Step 2: sendKeys on INPUT",
+              "code": "driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(\"secretpassword\");",
+              "xpath": "//*[@id='password']"
+            },
+            {
+              "stepNumber": 3,
+              "comment": "// Step 3: click on BUTTON", 
+              "code": "driver.findElement(By.xpath(\"//*[@id='login-btn']\")).click();",
+              "xpath": "//*[@id='login-btn']"
+            }
+          ]
+        }
+      ],
+      "fullTemplate": "import org.openqa.selenium.WebDriver;\nimport org.openqa.selenium.WebElement;\nimport org.openqa.selenium.By;\nimport org.openqa.selenium.support.ui.Select;\nimport org.openqa.selenium.Keys;\nimport org.junit.jupiter.api.Test;\n\npublic class RecordedTest {\n    private WebDriver driver;\n    \n    @Test\n    public void testRecordedFlow() {\n        // TODO: Initialize WebDriver\n        // driver = new ChromeDriver();\n        \n        try {\n            // Step 1: sendKeys on INPUT\n            driver.findElement(By.xpath(\"//*[@id='username']\")).sendKeys(\"john.doe\");\n\n            // Step 2: sendKeys on INPUT\n            driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(\"secretpassword\");\n\n            // Step 3: click on BUTTON\n            driver.findElement(By.xpath(\"//*[@id='login-btn']\")).click();\n        } finally {\n            // TODO: Close WebDriver\n            // driver.quit();\n        }\n    }\n}",
+      "pageObjectModel": {
+        "mainPage": {
+          "className": "MainPagePage",
+          "elements": {
+            "username": {
+              "locator": "//*[@id='username']",
+              "strategy": "xpath",
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "password": {
+              "locator": "//*[@id='password']", 
+              "strategy": "xpath",
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "loginBtn": {
+              "locator": "//*[@id='login-btn']",
+              "strategy": "xpath", 
+              "description": "Uses unique ID attribute - most reliable"
+            }
+          },
+          "methods": [
+            {
+              "methodName": "sendKeysUsername",
+              "code": "public void sendKeysUsername(String text) {\n    this.username.sendKeys(text);\n}"
+            },
+            {
+              "methodName": "sendKeysPassword",
+              "code": "public void sendKeysPassword(String text) {\n    this.password.sendKeys(text);\n}"
+            },
+            {
+              "methodName": "clickLoginBtn", 
+              "code": "public void clickLoginBtn() {\n    this.loginBtn.click();\n}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

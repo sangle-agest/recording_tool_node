@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selenium Recorder - Web Interface</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <i class="fas fa-video header-icon"></i>
+                <h1>Selenium Recorder</h1>
+                <p>Record browser interactions with smart XPath generation</p>
+            </div>
+            <div class="status-indicator">
+                <span class="status-dot" id="statusDot"></span>
+                <span class="status-text" id="statusText">Ready</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="control-panel">
+                <div class="form-section">
+                    <h3><i class="fas fa-cog"></i> Recording Configuration</h3>
+                    
+                    <div class="form-group">
+                        <label for="url">Target URL:</label>
+                        <div class="input-group">
+                            <input type="text" id="url" placeholder="https://example.com or file://path/to/file.html" 
+                                   value="file:///home/sangle/Documents/simple_recording_tool/test-page.html">
+                            <button type="button" id="browseBtn" class="btn-secondary">
+                                <i class="fas fa-folder-open"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="outputFile">Output File:</label>
+                            <input type="text" id="outputFile" placeholder="recording.json" value="web-recording.json">
+                        </div>
+                        <div class="form-group">
+                            <label for="inputDelay">Input Delay (ms):</label>
+                            <input type="number" id="inputDelay" min="100" max="5000" value="500">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="chromePort">Chrome Port:</label>
+                            <input type="number" id="chromePort" min="9000" max="9999" value="9222">
+                        </div>
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" id="headlessMode"> Headless Mode
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="button-group">
+                        <button type="button" id="startBtn" class="btn-primary">
+                            <i class="fas fa-play"></i> Start Recording
+                        </button>
+                        <button type="button" id="stopBtn" class="btn-danger" disabled>
+                            <i class="fas fa-stop"></i> Stop Recording
+                        </button>
+                        <button type="button" id="downloadBtn" class="btn-secondary" disabled>
+                            <i class="fas fa-download"></i> Download Results
+                        </button>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <h3><i class="fas fa-chart-bar"></i> Recording Statistics</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-value" id="totalSteps">0</span>
+                            <span class="stat-label">Total Steps</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value" id="eventsCollected">0</span>
+                            <span class="stat-label">Events Collected</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value" id="averageScore">-</span>
+                            <span class="stat-label">Avg XPath Score</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value" id="recordingTime">00:00</span>
+                            <span class="stat-label">Recording Time</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="files-section">
+                    <h3><i class="fas fa-folder-open"></i> Recording Files</h3>
+                    <div class="files-controls">
+                        <button type="button" id="refreshFilesBtn" class="btn-outline">
+                            <i class="fas fa-sync"></i> Refresh
+                        </button>
+                        <span class="files-info" id="filesInfo">Loading...</span>
+                    </div>
+                    <div class="files-list" id="filesList">
+                        <div class="files-empty">
+                            <i class="fas fa-file-video"></i>
+                            <p>No recordings found</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="log-panel">
+                <div class="log-header">
+                    <h3><i class="fas fa-list-alt"></i> Activity Log</h3>
+                    <div class="log-controls">
+                        <button type="button" id="clearLogBtn" class="btn-outline">
+                            <i class="fas fa-trash"></i> Clear
+                        </button>
+                        <button type="button" id="exportLogBtn" class="btn-outline">
+                            <i class="fas fa-file-export"></i> Export
+                        </button>
+                    </div>
+                </div>
+                <div class="log-content" id="logContent">
+                    <div class="log-entry info">
+                        <span class="log-timestamp">00:00:00</span>
+                        <span class="log-message">Web interface initialized. Ready to start recording.</span>
+                    </div>
+                </div>
+                <div class="log-footer">
+                    <div class="log-stats">
+                        <span>Lines: <span id="logLineCount">1</span></span>
+                        <span>Auto-scroll: <input type="checkbox" id="autoScroll" checked></span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Selenium Recorder - Chrome CDP Browser Automation Tool</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

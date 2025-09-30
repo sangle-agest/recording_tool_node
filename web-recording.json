@@ -1,0 +1,2339 @@
+{
+  "recording": {
+    "metadata": {
+      "version": "1.0.0",
+      "timestamp": "2025-09-30T04:18:47.762Z",
+      "totalSteps": 20,
+      "startUrl": "https://github.com/signup?source=form-home-signup&user_email=demo%40gmail.com",
+      "browser": "Chrome",
+      "tool": "Selenium Recorder"
+    },
+    "summary": {
+      "totalSteps": 20,
+      "actionBreakdown": {
+        "undefined": 8,
+        "click": 6,
+        "sendKeys": 5,
+        "keyPress": 1
+      },
+      "elementTypeBreakdown": {
+        "input": 8,
+        "span": 3,
+        "label": 1
+      },
+      "averageXPathScore": 37.92,
+      "qualityMetrics": {
+        "highQualityXPaths": 0,
+        "mediumQualityXPaths": 9,
+        "lowQualityXPaths": 3
+      }
+    },
+    "steps": [
+      {
+        "stepNumber": 1,
+        "timestamp": 1759205901881,
+        "action": {},
+        "target": {
+          "element": {
+            "attributes": {},
+            "outerHTML": null
+          },
+          "locators": {
+            "primary": null,
+            "alternatives": [],
+            "allXPaths": []
+          },
+          "dynamicTemplates": [],
+          "category": {
+            "type": "unknown",
+            "confidence": 0
+          }
+        },
+        "eventData": {},
+        "selenium": {
+          "webDriverCode": null,
+          "pageObjectMethod": null
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 2,
+        "timestamp": 1759205903448,
+        "action": {},
+        "target": {
+          "element": {
+            "attributes": {},
+            "outerHTML": null
+          },
+          "locators": {
+            "primary": null,
+            "alternatives": [],
+            "allXPaths": []
+          },
+          "dynamicTemplates": [],
+          "category": {
+            "type": "unknown",
+            "confidence": 0
+          }
+        },
+        "eventData": {},
+        "selenium": {
+          "webDriverCode": null,
+          "pageObjectMethod": null
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 3,
+        "timestamp": 1759205903448,
+        "action": {},
+        "target": {
+          "element": {
+            "attributes": {},
+            "outerHTML": null
+          },
+          "locators": {
+            "primary": null,
+            "alternatives": [],
+            "allXPaths": []
+          },
+          "dynamicTemplates": [],
+          "category": {
+            "type": "unknown",
+            "confidence": 0
+          }
+        },
+        "eventData": {},
+        "selenium": {
+          "webDriverCode": null,
+          "pageObjectMethod": null
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 4,
+        "timestamp": 1759205903448,
+        "action": {},
+        "target": {
+          "element": {
+            "attributes": {},
+            "outerHTML": null
+          },
+          "locators": {
+            "primary": null,
+            "alternatives": [],
+            "allXPaths": []
+          },
+          "dynamicTemplates": [],
+          "category": {
+            "type": "unknown",
+            "confidence": 0
+          }
+        },
+        "eventData": {},
+        "selenium": {
+          "webDriverCode": null,
+          "pageObjectMethod": null
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 5,
+        "timestamp": 1759205903448,
+        "action": {},
+        "target": {
+          "element": {
+            "attributes": {},
+            "outerHTML": null
+          },
+          "locators": {
+            "primary": null,
+            "alternatives": [],
+            "allXPaths": []
+          },
+          "dynamicTemplates": [],
+          "category": {
+            "type": "unknown",
+            "confidence": 0
+          }
+        },
+        "eventData": {},
+        "selenium": {
+          "webDriverCode": null,
+          "pageObjectMethod": null
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 6,
+        "timestamp": 1759205909787,
+        "action": {},
+        "target": {
+          "element": {
+            "attributes": {},
+            "outerHTML": null
+          },
+          "locators": {
+            "primary": null,
+            "alternatives": [],
+            "allXPaths": []
+          },
+          "dynamicTemplates": [],
+          "category": {
+            "type": "unknown",
+            "confidence": 0
+          }
+        },
+        "eventData": {},
+        "selenium": {
+          "webDriverCode": null,
+          "pageObjectMethod": null
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 7,
+        "timestamp": 1759205910235,
+        "action": {},
+        "target": {
+          "element": {
+            "attributes": {},
+            "outerHTML": null
+          },
+          "locators": {
+            "primary": null,
+            "alternatives": [],
+            "allXPaths": []
+          },
+          "dynamicTemplates": [],
+          "category": {
+            "type": "unknown",
+            "confidence": 0
+          }
+        },
+        "eventData": {},
+        "selenium": {
+          "webDriverCode": null,
+          "pageObjectMethod": null
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 8,
+        "timestamp": 1759205910405,
+        "action": {},
+        "target": {
+          "element": {
+            "attributes": {},
+            "outerHTML": null
+          },
+          "locators": {
+            "primary": null,
+            "alternatives": [],
+            "allXPaths": []
+          },
+          "dynamicTemplates": [],
+          "category": {
+            "type": "unknown",
+            "confidence": 0
+          }
+        },
+        "eventData": {},
+        "selenium": {
+          "webDriverCode": null,
+          "pageObjectMethod": null
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 9,
+        "timestamp": 1759205913689,
+        "action": {
+          "type": "click",
+          "description": "Click on element",
+          "seleniumMethod": "click()"
+        },
+        "target": {
+          "element": {
+            "tagName": "INPUT",
+            "attributes": {
+              "id": "password",
+              "placeholder": "Password",
+              "class": "form-control width-full js-auto-check-input js-nux-input signup-form-fields__input",
+              "required": "",
+              "passwordrules": "minlength: 15; allowed: unicode;",
+              "autocapitalize": "off",
+              "autocomplete": "off",
+              "aria-describedby": " password-helper",
+              "autocorrect": "off",
+              "data-target": "visible-password.input",
+              "dir": "auto",
+              "type": "password",
+              "name": "user[password]",
+              "spellcheck": "false"
+            },
+            "textContent": "",
+            "outerHTML": "<input>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='password']",
+              "strategy": "ById",
+              "score": 45,
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "alternatives": [
+              {
+                "xpath": "//input[@name='user[password]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//auto-check[contains(@class, 'signup-form-fields__validate')]//input",
+                "strategy": "ByRelativePath",
+                "score": 15,
+                "description": "Uses parent element context"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//*[@id='password']",
+                "strategy": "ById",
+                "score": 45,
+                "description": "Uses unique ID attribute - most reliable"
+              },
+              {
+                "xpath": "//input[@name='user[password]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//auto-check[contains(@class, 'signup-form-fields__validate')]//input",
+                "strategy": "ByRelativePath",
+                "score": 15,
+                "description": "Uses parent element context"
+              },
+              {
+                "xpath": "//input[@placeholder='Password']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//input[@name='%s']",
+              "placeholder": "field_name",
+              "example": "user[password]",
+              "description": "Find input by name attribute"
+            },
+            {
+              "template": "//input[@placeholder='%s']",
+              "placeholder": "placeholder_text",
+              "example": "Password",
+              "description": "Find input by placeholder text"
+            },
+            {
+              "template": "//input[@type='%s']",
+              "placeholder": "input_type",
+              "example": "password",
+              "description": "Find input by type attribute"
+            }
+          ],
+          "category": {
+            "type": "input",
+            "confidence": 85
+          }
+        },
+        "eventData": {
+          "type": "click",
+          "timestamp": 1759205913689,
+          "coordinates": {
+            "x": 235,
+            "y": 144
+          },
+          "button": 0
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='password']\")).click();",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='password']\"));\nelement.click();",
+          "pageObjectMethod": {
+            "methodName": "clickpassword",
+            "code": "public void clickpassword() {\n    this.password\nelement.click();\n}",
+            "elementName": "password"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 10,
+        "timestamp": 1759205914560,
+        "action": {
+          "type": "sendKeys",
+          "description": "Type text into element",
+          "seleniumMethod": "sendKeys(text)"
+        },
+        "target": {
+          "element": {
+            "tagName": "INPUT",
+            "attributes": {
+              "id": "password",
+              "placeholder": "Password",
+              "class": "form-control width-full js-auto-check-input js-nux-input signup-form-fields__input",
+              "required": "",
+              "passwordrules": "minlength: 15; allowed: unicode;",
+              "autocapitalize": "off",
+              "autocomplete": "off",
+              "autocorrect": "off",
+              "data-target": "visible-password.input",
+              "dir": "auto",
+              "type": "password",
+              "name": "user[password]",
+              "spellcheck": "false",
+              "aria-describedby": "password-helper"
+            },
+            "textContent": "",
+            "outerHTML": "<input>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='password']",
+              "strategy": "ById",
+              "score": 45,
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "alternatives": [
+              {
+                "xpath": "//input[@name='user[password]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//input[@placeholder='Password']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//*[@id='password']",
+                "strategy": "ById",
+                "score": 45,
+                "description": "Uses unique ID attribute - most reliable"
+              },
+              {
+                "xpath": "//input[@name='user[password]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//input[@placeholder='Password']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//input[@name='%s']",
+              "placeholder": "field_name",
+              "example": "user[password]",
+              "description": "Find input by name attribute"
+            },
+            {
+              "template": "//input[@placeholder='%s']",
+              "placeholder": "placeholder_text",
+              "example": "Password",
+              "description": "Find input by placeholder text"
+            },
+            {
+              "template": "//input[@type='%s']",
+              "placeholder": "input_type",
+              "example": "password",
+              "description": "Find input by type attribute"
+            }
+          ],
+          "category": {
+            "type": "input",
+            "confidence": 85
+          }
+        },
+        "eventData": {
+          "type": "input",
+          "timestamp": 1759205914560,
+          "value": "he",
+          "inputType": "insertText"
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(\"he\");",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='password']\"));\nelement.sendKeys(\"he\");",
+          "pageObjectMethod": {
+            "methodName": "sendKeyspassword",
+            "code": "public void sendKeyspassword(String text) {\n    this.password\nelement.sendKeys(\"he\");\n}",
+            "elementName": "password"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 11,
+        "timestamp": 1759205915132,
+        "action": {
+          "type": "keyPress",
+          "description": "Press key",
+          "seleniumMethod": "sendKeys(Keys.KEY)"
+        },
+        "target": {
+          "element": {
+            "tagName": "INPUT",
+            "attributes": {
+              "id": "password",
+              "placeholder": "Password",
+              "class": "form-control width-full js-auto-check-input js-nux-input signup-form-fields__input",
+              "required": "",
+              "passwordrules": "minlength: 15; allowed: unicode;",
+              "autocapitalize": "off",
+              "autocomplete": "off",
+              "autocorrect": "off",
+              "data-target": "visible-password.input",
+              "dir": "auto",
+              "type": "password",
+              "name": "user[password]",
+              "spellcheck": "false",
+              "aria-describedby": "password-helper"
+            },
+            "textContent": "",
+            "outerHTML": "<input>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='password']",
+              "strategy": "ById",
+              "score": 45,
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "alternatives": [
+              {
+                "xpath": "//input[@name='user[password]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//auto-check[contains(@class, 'signup-form-fields__validate')]//input",
+                "strategy": "ByRelativePath",
+                "score": 15,
+                "description": "Uses parent element context"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//*[@id='password']",
+                "strategy": "ById",
+                "score": 45,
+                "description": "Uses unique ID attribute - most reliable"
+              },
+              {
+                "xpath": "//input[@name='user[password]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//auto-check[contains(@class, 'signup-form-fields__validate')]//input",
+                "strategy": "ByRelativePath",
+                "score": 15,
+                "description": "Uses parent element context"
+              },
+              {
+                "xpath": "//input[@placeholder='Password']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//input[@name='%s']",
+              "placeholder": "field_name",
+              "example": "user[password]",
+              "description": "Find input by name attribute"
+            },
+            {
+              "template": "//input[@placeholder='%s']",
+              "placeholder": "placeholder_text",
+              "example": "Password",
+              "description": "Find input by placeholder text"
+            },
+            {
+              "template": "//input[@type='%s']",
+              "placeholder": "input_type",
+              "example": "password",
+              "description": "Find input by type attribute"
+            }
+          ],
+          "category": {
+            "type": "input",
+            "confidence": 85
+          }
+        },
+        "eventData": {
+          "type": "keydown",
+          "timestamp": 1759205915132,
+          "key": "Tab",
+          "keyCode": 9
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(Keys.TAB);",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='password']\"));",
+          "pageObjectMethod": {
+            "methodName": "keyPresspassword",
+            "code": "public void keyPresspassword() {\n    this.password\n}",
+            "elementName": "password"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 12,
+        "timestamp": 1759205914898,
+        "action": {
+          "type": "sendKeys",
+          "description": "Type text into element",
+          "seleniumMethod": "sendKeys(text)"
+        },
+        "target": {
+          "element": {
+            "tagName": "INPUT",
+            "attributes": {
+              "id": "password",
+              "placeholder": "Password",
+              "class": "form-control width-full js-auto-check-input js-nux-input signup-form-fields__input",
+              "required": "",
+              "passwordrules": "minlength: 15; allowed: unicode;",
+              "autocapitalize": "off",
+              "autocomplete": "off",
+              "autocorrect": "off",
+              "data-target": "visible-password.input",
+              "dir": "auto",
+              "type": "password",
+              "name": "user[password]",
+              "spellcheck": "false",
+              "aria-describedby": "password-helper"
+            },
+            "textContent": "",
+            "outerHTML": "<input>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='password']",
+              "strategy": "ById",
+              "score": 45,
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "alternatives": [
+              {
+                "xpath": "//input[@name='user[password]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//input[@placeholder='Password']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//*[@id='password']",
+                "strategy": "ById",
+                "score": 45,
+                "description": "Uses unique ID attribute - most reliable"
+              },
+              {
+                "xpath": "//input[@name='user[password]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//input[@placeholder='Password']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//input[@name='%s']",
+              "placeholder": "field_name",
+              "example": "user[password]",
+              "description": "Find input by name attribute"
+            },
+            {
+              "template": "//input[@placeholder='%s']",
+              "placeholder": "placeholder_text",
+              "example": "Password",
+              "description": "Find input by placeholder text"
+            },
+            {
+              "template": "//input[@type='%s']",
+              "placeholder": "input_type",
+              "example": "password",
+              "description": "Find input by type attribute"
+            }
+          ],
+          "category": {
+            "type": "input",
+            "confidence": 85
+          }
+        },
+        "eventData": {
+          "type": "input",
+          "timestamp": 1759205914898,
+          "value": "helo",
+          "inputType": "insertText"
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(\"helo\");",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='password']\"));\nelement.sendKeys(\"helo\");",
+          "pageObjectMethod": {
+            "methodName": "sendKeyspassword",
+            "code": "public void sendKeyspassword(String text) {\n    this.password\nelement.sendKeys(\"helo\");\n}",
+            "elementName": "password"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 13,
+        "timestamp": 1759205916062,
+        "action": {
+          "type": "sendKeys",
+          "description": "Type text into element",
+          "seleniumMethod": "sendKeys(text)"
+        },
+        "target": {
+          "element": {
+            "tagName": "INPUT",
+            "attributes": {
+              "id": "login",
+              "class": "form-control width-full js-octocaptcha-data-field js-auto-check-input js-nux-input signup-form-fields__input",
+              "required": "",
+              "placeholder": "Username",
+              "autocapitalize": "off",
+              "autocomplete": "off",
+              "autocorrect": "off",
+              "dir": "auto",
+              "data-octocaptcha-field-name": "login",
+              "type": "text",
+              "name": "user[login]",
+              "spellcheck": "false",
+              "aria-describedby": "username-helper"
+            },
+            "textContent": "",
+            "outerHTML": "<input>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='login']",
+              "strategy": "ById",
+              "score": 45,
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "alternatives": [
+              {
+                "xpath": "//input[@name='user[login]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-octocaptcha-data-field') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//input[@placeholder='Username']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//*[@id='login']",
+                "strategy": "ById",
+                "score": 45,
+                "description": "Uses unique ID attribute - most reliable"
+              },
+              {
+                "xpath": "//input[@name='user[login]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-octocaptcha-data-field') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//input[@placeholder='Username']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//input[@name='%s']",
+              "placeholder": "field_name",
+              "example": "user[login]",
+              "description": "Find input by name attribute"
+            },
+            {
+              "template": "//input[@placeholder='%s']",
+              "placeholder": "placeholder_text",
+              "example": "Username",
+              "description": "Find input by placeholder text"
+            },
+            {
+              "template": "//input[@type='%s']",
+              "placeholder": "input_type",
+              "example": "text",
+              "description": "Find input by type attribute"
+            }
+          ],
+          "category": {
+            "type": "input",
+            "confidence": 85
+          }
+        },
+        "eventData": {
+          "type": "input",
+          "timestamp": 1759205916062,
+          "value": "hel",
+          "inputType": "insertText"
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='login']\")).sendKeys(\"hel\");",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='login']\"));\nelement.sendKeys(\"hel\");",
+          "pageObjectMethod": {
+            "methodName": "sendKeyslogin",
+            "code": "public void sendKeyslogin(String text) {\n    this.login\nelement.sendKeys(\"hel\");\n}",
+            "elementName": "login"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 14,
+        "timestamp": 1759205916931,
+        "action": {
+          "type": "sendKeys",
+          "description": "Type text into element",
+          "seleniumMethod": "sendKeys(text)"
+        },
+        "target": {
+          "element": {
+            "tagName": "INPUT",
+            "attributes": {
+              "id": "login",
+              "class": "form-control width-full js-octocaptcha-data-field js-auto-check-input js-nux-input signup-form-fields__input",
+              "required": "",
+              "placeholder": "Username",
+              "autocapitalize": "off",
+              "autocomplete": "off",
+              "autocorrect": "off",
+              "dir": "auto",
+              "data-octocaptcha-field-name": "login",
+              "type": "text",
+              "name": "user[login]",
+              "spellcheck": "false",
+              "aria-describedby": "username-helper"
+            },
+            "textContent": "",
+            "outerHTML": "<input>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='login']",
+              "strategy": "ById",
+              "score": 45,
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "alternatives": [
+              {
+                "xpath": "//input[@name='user[login]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-octocaptcha-data-field') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//input[@placeholder='Username']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//*[@id='login']",
+                "strategy": "ById",
+                "score": 45,
+                "description": "Uses unique ID attribute - most reliable"
+              },
+              {
+                "xpath": "//input[@name='user[login]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'form-control') and contains(@class, 'width-full') and contains(@class, 'js-octocaptcha-data-field') and contains(@class, 'js-auto-check-input') and contains(@class, 'js-nux-input') and contains(@class, 'signup-form-fields__input')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//input[@placeholder='Username']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//input[@name='%s']",
+              "placeholder": "field_name",
+              "example": "user[login]",
+              "description": "Find input by name attribute"
+            },
+            {
+              "template": "//input[@placeholder='%s']",
+              "placeholder": "placeholder_text",
+              "example": "Username",
+              "description": "Find input by placeholder text"
+            },
+            {
+              "template": "//input[@type='%s']",
+              "placeholder": "input_type",
+              "example": "text",
+              "description": "Find input by type attribute"
+            }
+          ],
+          "category": {
+            "type": "input",
+            "confidence": 85
+          }
+        },
+        "eventData": {
+          "type": "input",
+          "timestamp": 1759205916931,
+          "value": "hello",
+          "inputType": "insertText"
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='login']\")).sendKeys(\"hello\");",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='login']\"));\nelement.sendKeys(\"hello\");",
+          "pageObjectMethod": {
+            "methodName": "sendKeyslogin",
+            "code": "public void sendKeyslogin(String text) {\n    this.login\nelement.sendKeys(\"hello\");\n}",
+            "elementName": "login"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "visibility",
+            "code": "Assert.assertTrue(element.isDisplayed());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 15,
+        "timestamp": 1759205918504,
+        "action": {
+          "type": "click",
+          "description": "Click on element",
+          "seleniumMethod": "click()"
+        },
+        "target": {
+          "element": {
+            "tagName": "SPAN",
+            "attributes": {},
+            "textContent": "Vietnam",
+            "outerHTML": "<span>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//span[contains(@class, 'Button-label')]//span",
+              "strategy": "ByRelativePath",
+              "score": 20,
+              "description": "Uses parent element context"
+            },
+            "alternatives": [
+              {
+                "xpath": "//span[normalize-space(text())='Vietnam']",
+                "strategy": "ByTagAndText",
+                "score": 5,
+                "description": "Uses visible text - good for buttons/links"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//span[contains(@class, 'Button-label')]//span",
+                "strategy": "ByRelativePath",
+                "score": 20,
+                "description": "Uses parent element context"
+              },
+              {
+                "xpath": "//span[normalize-space(text())='Vietnam']",
+                "strategy": "ByTagAndText",
+                "score": 5,
+                "description": "Uses visible text - good for buttons/links"
+              }
+            ]
+          },
+          "dynamicTemplates": [],
+          "category": {
+            "type": "form_field",
+            "confidence": 50
+          }
+        },
+        "eventData": {
+          "type": "click",
+          "timestamp": 1759205918504,
+          "coordinates": {
+            "x": 238,
+            "y": 439
+          },
+          "button": 0
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//span[contains(@class, 'Button-label')]//span\")).click();",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//span[contains(@class, 'Button-label')]//span\"));\nelement.click();",
+          "pageObjectMethod": {
+            "methodName": "clickvietnam",
+            "code": "public void clickvietnam() {\n    this.vietnam\nelement.click();\n}",
+            "elementName": "vietnam"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "text",
+            "code": "Assert.assertEquals(\"Vietnam\", element.getText());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 16,
+        "timestamp": 1759205920080,
+        "action": {
+          "type": "click",
+          "description": "Click on element",
+          "seleniumMethod": "click()"
+        },
+        "target": {
+          "element": {
+            "tagName": "SPAN",
+            "attributes": {
+              "data-view-component": "true",
+              "class": "ActionListItem-label"
+            },
+            "textContent": "Albania",
+            "outerHTML": "<span>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='item-33216409-085b-4e59-b83b-5b38e9697cf1']//span",
+              "strategy": "ByRelativePath",
+              "score": 40,
+              "description": "Uses parent element context"
+            },
+            "alternatives": [
+              {
+                "xpath": "//span[contains(@class, 'ActionListItem-label')]",
+                "strategy": "ByClass",
+                "score": 20,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//span[normalize-space(text())='Albania']",
+                "strategy": "ByTagAndText",
+                "score": 5,
+                "description": "Uses visible text - good for buttons/links"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//*[@id='item-33216409-085b-4e59-b83b-5b38e9697cf1']//span",
+                "strategy": "ByRelativePath",
+                "score": 40,
+                "description": "Uses parent element context"
+              },
+              {
+                "xpath": "//span[contains(@class, 'ActionListItem-label')]",
+                "strategy": "ByClass",
+                "score": 20,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//span[normalize-space(text())='Albania']",
+                "strategy": "ByTagAndText",
+                "score": 5,
+                "description": "Uses visible text - good for buttons/links"
+              }
+            ]
+          },
+          "dynamicTemplates": [],
+          "category": {
+            "type": "form_field",
+            "confidence": 50
+          }
+        },
+        "eventData": {
+          "type": "click",
+          "timestamp": 1759205920080,
+          "coordinates": {
+            "x": 250,
+            "y": 335
+          },
+          "button": 0
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='item-33216409-085b-4e59-b83b-5b38e9697cf1']//span\")).click();",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='item-33216409-085b-4e59-b83b-5b38e9697cf1']//span\"));\nelement.click();",
+          "pageObjectMethod": {
+            "methodName": "clickalbania",
+            "code": "public void clickalbania() {\n    this.albania\nelement.click();\n}",
+            "elementName": "albania"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "text",
+            "code": "Assert.assertEquals(\"Albania\", element.getText());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 17,
+        "timestamp": 1759205923064,
+        "action": {
+          "type": "click",
+          "description": "Click on element",
+          "seleniumMethod": "click()"
+        },
+        "target": {
+          "element": {
+            "tagName": "LABEL",
+            "attributes": {
+              "class": "text-normal FormControl-label",
+              "for": "user_signup[marketing_consent]"
+            },
+            "textContent": "Receive occasional product updates and announcements",
+            "outerHTML": "<label>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//label[contains(@class, 'text-normal') and contains(@class, 'FormControl-label')]",
+              "strategy": "ByClass",
+              "score": 15,
+              "description": "Uses CSS classes - moderate reliability"
+            },
+            "alternatives": [
+              {
+                "xpath": "//span[contains(@class, 'FormControl-checkbox-labelWrap')]//label",
+                "strategy": "ByRelativePath",
+                "score": 15,
+                "description": "Uses parent element context"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//label[contains(@class, 'text-normal') and contains(@class, 'FormControl-label')]",
+                "strategy": "ByClass",
+                "score": 15,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//span[contains(@class, 'FormControl-checkbox-labelWrap')]//label",
+                "strategy": "ByRelativePath",
+                "score": 15,
+                "description": "Uses parent element context"
+              }
+            ]
+          },
+          "dynamicTemplates": [],
+          "category": {
+            "type": "form_field",
+            "confidence": 50
+          }
+        },
+        "eventData": {
+          "type": "click",
+          "timestamp": 1759205923064,
+          "coordinates": {
+            "x": 220,
+            "y": 396
+          },
+          "button": 0
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//label[contains(@class, 'text-normal') and contains(@class, 'FormControl-label')]\")).click();",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//label[contains(@class, 'text-normal') and contains(@class, 'FormControl-label')]\"));\nelement.click();",
+          "pageObjectMethod": {
+            "methodName": "clickreceive_occasional_p",
+            "code": "public void clickreceive_occasional_p() {\n    this.receive_occasional_p\nelement.click();\n}",
+            "elementName": "receive_occasional_p"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "text",
+            "code": "Assert.assertEquals(\"Receive occasional product updates and announcements\", element.getText());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 18,
+        "timestamp": 1759205923067,
+        "action": {
+          "type": "click",
+          "description": "Click on element",
+          "seleniumMethod": "click()"
+        },
+        "target": {
+          "element": {
+            "tagName": "INPUT",
+            "attributes": {
+              "data-target": "signups-marketing-consent-fields.marketingConsentCheckbox",
+              "class": "FormControl-checkbox",
+              "type": "checkbox",
+              "value": "1",
+              "name": "user_signup[marketing_consent]",
+              "id": "user_signup[marketing_consent]"
+            },
+            "textContent": "",
+            "outerHTML": "<input>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='user_signup[marketing_consent]']",
+              "strategy": "ById",
+              "score": 45,
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "alternatives": [
+              {
+                "xpath": "//input[@name='user_signup[marketing_consent]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'FormControl-checkbox')]",
+                "strategy": "ByClass",
+                "score": 20,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//div[contains(@class, 'FormControl-checkbox-wrap')]//input",
+                "strategy": "ByRelativePath",
+                "score": 15,
+                "description": "Uses parent element context"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//*[@id='user_signup[marketing_consent]']",
+                "strategy": "ById",
+                "score": 45,
+                "description": "Uses unique ID attribute - most reliable"
+              },
+              {
+                "xpath": "//input[@name='user_signup[marketing_consent]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'FormControl-checkbox')]",
+                "strategy": "ByClass",
+                "score": 20,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//div[contains(@class, 'FormControl-checkbox-wrap')]//input",
+                "strategy": "ByRelativePath",
+                "score": 15,
+                "description": "Uses parent element context"
+              },
+              {
+                "xpath": "//input[@value='1']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//input[@type='checkbox' and @name='%s']",
+              "placeholder": "checkbox_name",
+              "example": "user_signup[marketing_consent]",
+              "description": "Find checkbox by name"
+            }
+          ],
+          "category": {
+            "type": "checkbox",
+            "confidence": 50
+          }
+        },
+        "eventData": {
+          "type": "click",
+          "timestamp": 1759205923067,
+          "coordinates": {
+            "x": 220,
+            "y": 396
+          },
+          "button": 0
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='user_signup[marketing_consent]']\")).click();",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='user_signup[marketing_consent]']\"));\nelement.click();",
+          "pageObjectMethod": {
+            "methodName": "clickuser_signup[Marketing_consent]",
+            "code": "public void clickuser_signup[Marketing_consent]() {\n    this.user_signup[Marketing_consent]\nelement.click();\n}",
+            "elementName": "user_signup[Marketing_consent]"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "value",
+            "code": "Assert.assertEquals(\"1\", element.getAttribute(\"value\"));"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 19,
+        "timestamp": 1759205923068,
+        "action": {
+          "type": "sendKeys",
+          "description": "Type text into element",
+          "seleniumMethod": "sendKeys(text)"
+        },
+        "target": {
+          "element": {
+            "tagName": "INPUT",
+            "attributes": {
+              "data-target": "signups-marketing-consent-fields.marketingConsentCheckbox",
+              "class": "FormControl-checkbox",
+              "type": "checkbox",
+              "value": "1",
+              "name": "user_signup[marketing_consent]",
+              "id": "user_signup[marketing_consent]"
+            },
+            "textContent": "",
+            "outerHTML": "<input>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//*[@id='user_signup[marketing_consent]']",
+              "strategy": "ById",
+              "score": 45,
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "alternatives": [
+              {
+                "xpath": "//input[@name='user_signup[marketing_consent]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'FormControl-checkbox')]",
+                "strategy": "ByClass",
+                "score": 20,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//input[@value='1']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//*[@id='user_signup[marketing_consent]']",
+                "strategy": "ById",
+                "score": 45,
+                "description": "Uses unique ID attribute - most reliable"
+              },
+              {
+                "xpath": "//input[@name='user_signup[marketing_consent]']",
+                "strategy": "ByName",
+                "score": 35,
+                "description": "Uses name attribute - good for form elements"
+              },
+              {
+                "xpath": "//input[contains(@class, 'FormControl-checkbox')]",
+                "strategy": "ByClass",
+                "score": 20,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//input[@value='1']",
+                "strategy": "ByAttributes",
+                "score": 5,
+                "description": "Uses stable attributes like data-testid"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//input[@type='checkbox' and @name='%s']",
+              "placeholder": "checkbox_name",
+              "example": "user_signup[marketing_consent]",
+              "description": "Find checkbox by name"
+            }
+          ],
+          "category": {
+            "type": "checkbox",
+            "confidence": 50
+          }
+        },
+        "eventData": {
+          "type": "input",
+          "timestamp": 1759205923068,
+          "value": "1",
+          "inputType": ""
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//*[@id='user_signup[marketing_consent]']\")).sendKeys(\"1\");",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//*[@id='user_signup[marketing_consent]']\"));\nelement.sendKeys(\"1\");",
+          "pageObjectMethod": {
+            "methodName": "sendKeysuser_signup[Marketing_consent]",
+            "code": "public void sendKeysuser_signup[Marketing_consent](String text) {\n    this.user_signup[Marketing_consent]\nelement.sendKeys(\"1\");\n}",
+            "elementName": "user_signup[Marketing_consent]"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "value",
+            "code": "Assert.assertEquals(\"1\", element.getAttribute(\"value\"));"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      },
+      {
+        "stepNumber": 20,
+        "timestamp": 1759205924552,
+        "action": {
+          "type": "click",
+          "description": "Click on element",
+          "seleniumMethod": "click()"
+        },
+        "target": {
+          "element": {
+            "tagName": "SPAN",
+            "attributes": {
+              "class": "Button-label"
+            },
+            "textContent": "Create account",
+            "outerHTML": "<span>"
+          },
+          "locators": {
+            "primary": {
+              "xpath": "//span[contains(@class, 'Button-label')]",
+              "strategy": "ByClass",
+              "score": 20,
+              "description": "Uses CSS classes - moderate reliability"
+            },
+            "alternatives": [
+              {
+                "xpath": "//span[contains(@class, 'Button-content')]//span",
+                "strategy": "ByRelativePath",
+                "score": 20,
+                "description": "Uses parent element context"
+              },
+              {
+                "xpath": "//span[normalize-space(text())='Create account']",
+                "strategy": "ByTagAndText",
+                "score": 5,
+                "description": "Uses visible text - good for buttons/links"
+              }
+            ],
+            "allXPaths": [
+              {
+                "xpath": "//span[contains(@class, 'Button-label')]",
+                "strategy": "ByClass",
+                "score": 20,
+                "description": "Uses CSS classes - moderate reliability"
+              },
+              {
+                "xpath": "//span[contains(@class, 'Button-content')]//span",
+                "strategy": "ByRelativePath",
+                "score": 20,
+                "description": "Uses parent element context"
+              },
+              {
+                "xpath": "//span[normalize-space(text())='Create account']",
+                "strategy": "ByTagAndText",
+                "score": 5,
+                "description": "Uses visible text - good for buttons/links"
+              }
+            ]
+          },
+          "dynamicTemplates": [
+            {
+              "template": "//button[normalize-space(text())='%s']",
+              "placeholder": "button_text",
+              "example": "Create account",
+              "description": "Find button by exact text content"
+            },
+            {
+              "template": "//button[contains(normalize-space(text()), '%s')]",
+              "placeholder": "partial_text",
+              "example": "Create acc",
+              "description": "Find button by partial text content"
+            },
+            {
+              "template": "//button[contains(@class, '%s')]",
+              "placeholder": "button_class",
+              "example": "Button-label",
+              "description": "Find button by CSS class"
+            }
+          ],
+          "category": {
+            "type": "button",
+            "confidence": 70
+          }
+        },
+        "eventData": {
+          "type": "click",
+          "timestamp": 1759205924552,
+          "coordinates": {
+            "x": 388,
+            "y": 443
+          },
+          "button": 0
+        },
+        "selenium": {
+          "javaCommand": "driver.findElement(By.xpath(\"//span[contains(@class, 'Button-label')]\")).click();",
+          "webDriverCode": "WebElement element = driver.findElement(By.xpath(\"//span[contains(@class, 'Button-label')]\"));\nelement.click();",
+          "pageObjectMethod": {
+            "methodName": "clickcreate_account",
+            "code": "public void clickcreate_account() {\n    this.create_account\nelement.click();\n}",
+            "elementName": "create_account"
+          }
+        },
+        "validation": {
+          "recommended": {
+            "type": "text",
+            "code": "Assert.assertEquals(\"Create account\", element.getText());"
+          },
+          "alternatives": [
+            {
+              "type": "enabled",
+              "code": "Assert.assertTrue(element.isEnabled());"
+            },
+            {
+              "type": "selected",
+              "code": "Assert.assertTrue(element.isSelected());"
+            }
+          ]
+        }
+      }
+    ],
+    "locatorDictionary": {
+      "categories": {
+        "input": {
+          "count": 6,
+          "averageConfidence": 85,
+          "examples": [
+            {
+              "xpath": "//*[@id='password']",
+              "element": "INPUT",
+              "attributes": {
+                "id": "password",
+                "placeholder": "Password",
+                "class": "form-control width-full js-auto-check-input js-nux-input signup-form-fields__input",
+                "required": "",
+                "passwordrules": "minlength: 15; allowed: unicode;",
+                "autocapitalize": "off",
+                "autocomplete": "off",
+                "aria-describedby": " password-helper",
+                "autocorrect": "off",
+                "data-target": "visible-password.input",
+                "dir": "auto",
+                "type": "password",
+                "name": "user[password]",
+                "spellcheck": "false"
+              }
+            },
+            {
+              "xpath": "//*[@id='password']",
+              "element": "INPUT",
+              "attributes": {
+                "id": "password",
+                "placeholder": "Password",
+                "class": "form-control width-full js-auto-check-input js-nux-input signup-form-fields__input",
+                "required": "",
+                "passwordrules": "minlength: 15; allowed: unicode;",
+                "autocapitalize": "off",
+                "autocomplete": "off",
+                "autocorrect": "off",
+                "data-target": "visible-password.input",
+                "dir": "auto",
+                "type": "password",
+                "name": "user[password]",
+                "spellcheck": "false",
+                "aria-describedby": "password-helper"
+              }
+            },
+            {
+              "xpath": "//*[@id='password']",
+              "element": "INPUT",
+              "attributes": {
+                "id": "password",
+                "placeholder": "Password",
+                "class": "form-control width-full js-auto-check-input js-nux-input signup-form-fields__input",
+                "required": "",
+                "passwordrules": "minlength: 15; allowed: unicode;",
+                "autocapitalize": "off",
+                "autocomplete": "off",
+                "autocorrect": "off",
+                "data-target": "visible-password.input",
+                "dir": "auto",
+                "type": "password",
+                "name": "user[password]",
+                "spellcheck": "false",
+                "aria-describedby": "password-helper"
+              }
+            }
+          ]
+        },
+        "form_field": {
+          "count": 3,
+          "averageConfidence": 50,
+          "examples": [
+            {
+              "xpath": "//span[contains(@class, 'Button-label')]//span",
+              "element": "SPAN",
+              "attributes": {}
+            },
+            {
+              "xpath": "//*[@id='item-33216409-085b-4e59-b83b-5b38e9697cf1']//span",
+              "element": "SPAN",
+              "attributes": {
+                "data-view-component": "true",
+                "class": "ActionListItem-label"
+              }
+            },
+            {
+              "xpath": "//label[contains(@class, 'text-normal') and contains(@class, 'FormControl-label')]",
+              "element": "LABEL",
+              "attributes": {
+                "class": "text-normal FormControl-label",
+                "for": "user_signup[marketing_consent]"
+              }
+            }
+          ]
+        },
+        "checkbox": {
+          "count": 2,
+          "averageConfidence": 50,
+          "examples": [
+            {
+              "xpath": "//*[@id='user_signup[marketing_consent]']",
+              "element": "INPUT",
+              "attributes": {
+                "data-target": "signups-marketing-consent-fields.marketingConsentCheckbox",
+                "class": "FormControl-checkbox",
+                "type": "checkbox",
+                "value": "1",
+                "name": "user_signup[marketing_consent]",
+                "id": "user_signup[marketing_consent]"
+              }
+            },
+            {
+              "xpath": "//*[@id='user_signup[marketing_consent]']",
+              "element": "INPUT",
+              "attributes": {
+                "data-target": "signups-marketing-consent-fields.marketingConsentCheckbox",
+                "class": "FormControl-checkbox",
+                "type": "checkbox",
+                "value": "1",
+                "name": "user_signup[marketing_consent]",
+                "id": "user_signup[marketing_consent]"
+              }
+            }
+          ]
+        },
+        "button": {
+          "count": 1,
+          "averageConfidence": 70,
+          "examples": [
+            {
+              "xpath": "//span[contains(@class, 'Button-label')]",
+              "element": "SPAN",
+              "attributes": {
+                "class": "Button-label"
+              }
+            }
+          ]
+        }
+      },
+      "templates": {
+        "input_field_name": {
+          "category": "input",
+          "template": "//input[@name='%s']",
+          "placeholder": "field_name",
+          "description": "Find input by name attribute",
+          "examples": [
+            "user[password]",
+            "user[password]",
+            "user[password]",
+            "user[password]",
+            "user[login]"
+          ]
+        },
+        "input_placeholder_text": {
+          "category": "input",
+          "template": "//input[@placeholder='%s']",
+          "placeholder": "placeholder_text",
+          "description": "Find input by placeholder text",
+          "examples": [
+            "Password",
+            "Password",
+            "Password",
+            "Password",
+            "Username"
+          ]
+        },
+        "input_input_type": {
+          "category": "input",
+          "template": "//input[@type='%s']",
+          "placeholder": "input_type",
+          "description": "Find input by type attribute",
+          "examples": [
+            "password",
+            "password",
+            "password",
+            "password",
+            "text"
+          ]
+        },
+        "checkbox_checkbox_name": {
+          "category": "checkbox",
+          "template": "//input[@type='checkbox' and @name='%s']",
+          "placeholder": "checkbox_name",
+          "description": "Find checkbox by name",
+          "examples": [
+            "user_signup[marketing_consent]",
+            "user_signup[marketing_consent]"
+          ]
+        },
+        "button_button_text": {
+          "category": "button",
+          "template": "//button[normalize-space(text())='%s']",
+          "placeholder": "button_text",
+          "description": "Find button by exact text content",
+          "examples": [
+            "Create account"
+          ]
+        },
+        "button_partial_text": {
+          "category": "button",
+          "template": "//button[contains(normalize-space(text()), '%s')]",
+          "placeholder": "partial_text",
+          "description": "Find button by partial text content",
+          "examples": [
+            "Create acc"
+          ]
+        },
+        "button_button_class": {
+          "category": "button",
+          "template": "//button[contains(@class, '%s')]",
+          "placeholder": "button_class",
+          "description": "Find button by CSS class",
+          "examples": [
+            "Button-label"
+          ]
+        }
+      },
+      "patterns": {}
+    },
+    "seleniumTemplate": {
+      "language": "java",
+      "framework": "junit5",
+      "imports": [
+        "import org.openqa.selenium.WebDriver;",
+        "import org.openqa.selenium.WebElement;",
+        "import org.openqa.selenium.By;",
+        "import org.openqa.selenium.support.ui.Select;",
+        "import org.openqa.selenium.Keys;",
+        "import org.junit.jupiter.api.Test;"
+      ],
+      "className": "RecordedTest",
+      "methods": [
+        {
+          "name": "testRecordedFlow",
+          "steps": [
+            {
+              "stepNumber": 1,
+              "comment": "// Step 1: click on INPUT",
+              "code": "driver.findElement(By.xpath(\"//*[@id='password']\")).click();",
+              "xpath": "//*[@id='password']",
+              "validation": {
+                "type": "visibility",
+                "code": "Assert.assertTrue(element.isDisplayed());"
+              }
+            },
+            {
+              "stepNumber": 2,
+              "comment": "// Step 2: sendKeys on INPUT",
+              "code": "driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(\"he\");",
+              "xpath": "//*[@id='password']",
+              "validation": {
+                "type": "visibility",
+                "code": "Assert.assertTrue(element.isDisplayed());"
+              }
+            },
+            {
+              "stepNumber": 3,
+              "comment": "// Step 3: keyPress on INPUT",
+              "code": "driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(Keys.TAB);",
+              "xpath": "//*[@id='password']",
+              "validation": {
+                "type": "visibility",
+                "code": "Assert.assertTrue(element.isDisplayed());"
+              }
+            },
+            {
+              "stepNumber": 4,
+              "comment": "// Step 4: sendKeys on INPUT",
+              "code": "driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(\"helo\");",
+              "xpath": "//*[@id='password']",
+              "validation": {
+                "type": "visibility",
+                "code": "Assert.assertTrue(element.isDisplayed());"
+              }
+            },
+            {
+              "stepNumber": 5,
+              "comment": "// Step 5: sendKeys on INPUT",
+              "code": "driver.findElement(By.xpath(\"//*[@id='login']\")).sendKeys(\"hel\");",
+              "xpath": "//*[@id='login']",
+              "validation": {
+                "type": "visibility",
+                "code": "Assert.assertTrue(element.isDisplayed());"
+              }
+            },
+            {
+              "stepNumber": 6,
+              "comment": "// Step 6: sendKeys on INPUT",
+              "code": "driver.findElement(By.xpath(\"//*[@id='login']\")).sendKeys(\"hello\");",
+              "xpath": "//*[@id='login']",
+              "validation": {
+                "type": "visibility",
+                "code": "Assert.assertTrue(element.isDisplayed());"
+              }
+            },
+            {
+              "stepNumber": 7,
+              "comment": "// Step 7: click on SPAN",
+              "code": "driver.findElement(By.xpath(\"//span[contains(@class, 'Button-label')]//span\")).click();",
+              "xpath": "//span[contains(@class, 'Button-label')]//span",
+              "validation": {
+                "type": "text",
+                "code": "Assert.assertEquals(\"Vietnam\", element.getText());"
+              }
+            },
+            {
+              "stepNumber": 8,
+              "comment": "// Step 8: click on SPAN",
+              "code": "driver.findElement(By.xpath(\"//*[@id='item-33216409-085b-4e59-b83b-5b38e9697cf1']//span\")).click();",
+              "xpath": "//*[@id='item-33216409-085b-4e59-b83b-5b38e9697cf1']//span",
+              "validation": {
+                "type": "text",
+                "code": "Assert.assertEquals(\"Albania\", element.getText());"
+              }
+            },
+            {
+              "stepNumber": 9,
+              "comment": "// Step 9: click on LABEL",
+              "code": "driver.findElement(By.xpath(\"//label[contains(@class, 'text-normal') and contains(@class, 'FormControl-label')]\")).click();",
+              "xpath": "//label[contains(@class, 'text-normal') and contains(@class, 'FormControl-label')]",
+              "validation": {
+                "type": "text",
+                "code": "Assert.assertEquals(\"Receive occasional product updates and announcements\", element.getText());"
+              }
+            },
+            {
+              "stepNumber": 10,
+              "comment": "// Step 10: click on INPUT",
+              "code": "driver.findElement(By.xpath(\"//*[@id='user_signup[marketing_consent]']\")).click();",
+              "xpath": "//*[@id='user_signup[marketing_consent]']",
+              "validation": {
+                "type": "value",
+                "code": "Assert.assertEquals(\"1\", element.getAttribute(\"value\"));"
+              }
+            },
+            {
+              "stepNumber": 11,
+              "comment": "// Step 11: sendKeys on INPUT",
+              "code": "driver.findElement(By.xpath(\"//*[@id='user_signup[marketing_consent]']\")).sendKeys(\"1\");",
+              "xpath": "//*[@id='user_signup[marketing_consent]']",
+              "validation": {
+                "type": "value",
+                "code": "Assert.assertEquals(\"1\", element.getAttribute(\"value\"));"
+              }
+            },
+            {
+              "stepNumber": 12,
+              "comment": "// Step 12: click on SPAN",
+              "code": "driver.findElement(By.xpath(\"//span[contains(@class, 'Button-label')]\")).click();",
+              "xpath": "//span[contains(@class, 'Button-label')]",
+              "validation": {
+                "type": "text",
+                "code": "Assert.assertEquals(\"Create account\", element.getText());"
+              }
+            }
+          ]
+        }
+      ],
+      "fullTemplate": "import org.openqa.selenium.WebDriver;\nimport org.openqa.selenium.WebElement;\nimport org.openqa.selenium.By;\nimport org.openqa.selenium.support.ui.Select;\nimport org.openqa.selenium.Keys;\nimport org.junit.jupiter.api.Test;\n\npublic class RecordedTest {\n    private WebDriver driver;\n    \n    @Test\n    public void testRecordedFlow() {\n        // TODO: Initialize WebDriver\n        // driver = new ChromeDriver();\n        \n        try {\n            // Step 1: click on INPUT\n            driver.findElement(By.xpath(\"//*[@id='password']\")).click();\n\n            // Step 2: sendKeys on INPUT\n            driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(\"he\");\n\n            // Step 3: keyPress on INPUT\n            driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(Keys.TAB);\n\n            // Step 4: sendKeys on INPUT\n            driver.findElement(By.xpath(\"//*[@id='password']\")).sendKeys(\"helo\");\n\n            // Step 5: sendKeys on INPUT\n            driver.findElement(By.xpath(\"//*[@id='login']\")).sendKeys(\"hel\");\n\n            // Step 6: sendKeys on INPUT\n            driver.findElement(By.xpath(\"//*[@id='login']\")).sendKeys(\"hello\");\n\n            // Step 7: click on SPAN\n            driver.findElement(By.xpath(\"//span[contains(@class, 'Button-label')]//span\")).click();\n\n            // Step 8: click on SPAN\n            driver.findElement(By.xpath(\"//*[@id='item-33216409-085b-4e59-b83b-5b38e9697cf1']//span\")).click();\n\n            // Step 9: click on LABEL\n            driver.findElement(By.xpath(\"//label[contains(@class, 'text-normal') and contains(@class, 'FormControl-label')]\")).click();\n\n            // Step 10: click on INPUT\n            driver.findElement(By.xpath(\"//*[@id='user_signup[marketing_consent]']\")).click();\n\n            // Step 11: sendKeys on INPUT\n            driver.findElement(By.xpath(\"//*[@id='user_signup[marketing_consent]']\")).sendKeys(\"1\");\n\n            // Step 12: click on SPAN\n            driver.findElement(By.xpath(\"//span[contains(@class, 'Button-label')]\")).click();\n        } finally {\n            // TODO: Close WebDriver\n            // driver.quit();\n        }\n    }\n}",
+      "pageObjectModel": {
+        "mainPage": {
+          "className": "mainPagePage",
+          "elements": {
+            "password": {
+              "locator": "//*[@id='password']",
+              "strategy": "xpath",
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "login": {
+              "locator": "//*[@id='login']",
+              "strategy": "xpath",
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "vietnam": {
+              "locator": "//span[contains(@class, 'Button-label')]//span",
+              "strategy": "xpath",
+              "description": "Uses parent element context"
+            },
+            "albania": {
+              "locator": "//*[@id='item-33216409-085b-4e59-b83b-5b38e9697cf1']//span",
+              "strategy": "xpath",
+              "description": "Uses parent element context"
+            },
+            "receive_occasional_p": {
+              "locator": "//label[contains(@class, 'text-normal') and contains(@class, 'FormControl-label')]",
+              "strategy": "xpath",
+              "description": "Uses CSS classes - moderate reliability"
+            },
+            "user_signup[Marketing_consent]": {
+              "locator": "//*[@id='user_signup[marketing_consent]']",
+              "strategy": "xpath",
+              "description": "Uses unique ID attribute - most reliable"
+            },
+            "create_account": {
+              "locator": "//span[contains(@class, 'Button-label')]",
+              "strategy": "xpath",
+              "description": "Uses CSS classes - moderate reliability"
+            }
+          },
+          "methods": [
+            {
+              "methodName": "clickpassword",
+              "code": "public void clickpassword() {\n    this.password\nelement.click();\n}",
+              "elementName": "password"
+            },
+            {
+              "methodName": "sendKeyspassword",
+              "code": "public void sendKeyspassword(String text) {\n    this.password\nelement.sendKeys(\"he\");\n}",
+              "elementName": "password"
+            },
+            {
+              "methodName": "keyPresspassword",
+              "code": "public void keyPresspassword() {\n    this.password\n}",
+              "elementName": "password"
+            },
+            {
+              "methodName": "sendKeyspassword",
+              "code": "public void sendKeyspassword(String text) {\n    this.password\nelement.sendKeys(\"helo\");\n}",
+              "elementName": "password"
+            },
+            {
+              "methodName": "sendKeyslogin",
+              "code": "public void sendKeyslogin(String text) {\n    this.login\nelement.sendKeys(\"hel\");\n}",
+              "elementName": "login"
+            },
+            {
+              "methodName": "sendKeyslogin",
+              "code": "public void sendKeyslogin(String text) {\n    this.login\nelement.sendKeys(\"hello\");\n}",
+              "elementName": "login"
+            },
+            {
+              "methodName": "clickvietnam",
+              "code": "public void clickvietnam() {\n    this.vietnam\nelement.click();\n}",
+              "elementName": "vietnam"
+            },
+            {
+              "methodName": "clickalbania",
+              "code": "public void clickalbania() {\n    this.albania\nelement.click();\n}",
+              "elementName": "albania"
+            },
+            {
+              "methodName": "clickreceive_occasional_p",
+              "code": "public void clickreceive_occasional_p() {\n    this.receive_occasional_p\nelement.click();\n}",
+              "elementName": "receive_occasional_p"
+            },
+            {
+              "methodName": "clickuser_signup[Marketing_consent]",
+              "code": "public void clickuser_signup[Marketing_consent]() {\n    this.user_signup[Marketing_consent]\nelement.click();\n}",
+              "elementName": "user_signup[Marketing_consent]"
+            },
+            {
+              "methodName": "sendKeysuser_signup[Marketing_consent]",
+              "code": "public void sendKeysuser_signup[Marketing_consent](String text) {\n    this.user_signup[Marketing_consent]\nelement.sendKeys(\"1\");\n}",
+              "elementName": "user_signup[Marketing_consent]"
+            },
+            {
+              "methodName": "clickcreate_account",
+              "code": "public void clickcreate_account() {\n    this.create_account\nelement.click();\n}",
+              "elementName": "create_account"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

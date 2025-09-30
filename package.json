@@ -1,0 +1,31 @@
+{
+  "name": "selenium-recorder",
+  "version": "1.0.0",
+  "description": "A Node.js tool to record browser interactions and generate smart XPath locators for Selenium Java automation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "record": "node index.js record",
+    "web": "node web/server.js",
+    "dev": "node web/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "selenium",
+    "xpath",
+    "automation",
+    "recording",
+    "chrome",
+    "devtools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "^19.11.1",
+    "chrome-remote-interface": "^0.33.0",
+    "commander": "^9.5.0",
+    "chalk": "^4.1.2",
+    "express": "^4.18.2",
+    "ws": "^8.13.0"
+  }
+}
